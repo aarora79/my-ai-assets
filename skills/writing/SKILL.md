@@ -198,3 +198,5 @@ After:
 > We changed how we answer customers. A person now replies within an hour, and repeat complaints dropped by a third.
 
 45 words to 20. Named the actor. Gave the numbers.
+
+<!-- Registry content-refresh test (mcp-gateway-registry PR #2045), 2026-11-18. Safe to remove. -->
