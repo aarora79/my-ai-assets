@@ -202,3 +202,5 @@ After:
 <!-- Registry content-refresh test (mcp-gateway-registry PR #2045), 2026-11-18. Safe to remove. -->
 
 <!-- CDN consistency test 17:55:25 -->
+
+<!-- CDN consistency test 18:01:46 -->
